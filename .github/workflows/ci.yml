@@ -59,7 +59,7 @@ jobs:
           cache: true
 
       - name: Run golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: "v2.14.0"
           # Build with the runner Go toolchain: prebuilt binaries lag the go directive (1.27).
